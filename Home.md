@@ -2,6 +2,7 @@
 ___
 
 ## Lore
+[[Mists of Eternal Rome|lore]]
 
 ## Game design
 
