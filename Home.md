@@ -2,7 +2,7 @@
 ___
 
 ## Lore
-[[Mists of Eternal Rome|lore]]
+[[Mists of Eternal Rome|lore page]]
 
 ## Game design
 
